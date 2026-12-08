@@ -1,0 +1,5 @@
+n=input()
+n=n.strip()
+n=n.lower()
+n=n.replace(" ","_")
+print(n)
